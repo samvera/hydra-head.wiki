@@ -24,4 +24,4 @@ To grant discover/read/edit access to these groups, simply add them to the list 
 This information about which groups & users should be granted which types of access is all written to XML datastreams that use the Hydra rightsMetadata schema.  We will look at an example of this XMl in [[Lesson: Reading Hydra rightsMetadata XML]]
 
 # Next Step
-Go on to [[Lesson: Set Permissions on an Object]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson: Create a Model that can track rightsMetadata]] or return to the [[Access Controls with Hydra]] tutorial.

@@ -67,7 +67,7 @@ h3. Tests to Define Expected Behaviors
 These tests describe how our JournalArticle objects will behave once the Model is fully defined.  We will have to do a few things before these tests pass, but it's important to define your goals before you start coding.
 
 <pre>
-# spec/modules/journal_article_spec.rb
+# spec/models/journal_article_spec.rb
 require 'spec_helper'
 
 describe JournalArticle do

@@ -83,7 +83,7 @@ describe JournalArticle do
     @article.descMetadata.should be_kind_of JournalArticleModsDatastream
     # Check for rightsMetadata datastream
     @article.datastreams.keys.should include("rightsMetadata")
-    @article.rightsMetadata.should be_kind_of Hydra::RightsMetadata
+    @article.rightsMetadata.should be_kind_of Hydra::Datastream::RightsMetadata
   end
   
   it "should have the attributes of a journal article and support update_attributes" do

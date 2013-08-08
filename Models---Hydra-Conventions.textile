@@ -12,6 +12,7 @@ h4. genericContent cModel
 
 * descMetadata (required): Descriptive Metadata like MODS or DC.  MODS is recommended
 * rightsMetadata (recommended): Rights, License, and Permissions information.  Hydra rightsMetadata XML is recommended.
+
 h4. Understanding Parts (Where will my uploaded files go?)
 
 h5. Primitives contain actual files

@@ -23,6 +23,7 @@ Older Documentation/Tutorials:
 - [[Understanding Hydra Access Controls|Access Controls]]
 - [[File Uploads]]
 - [[File Downloads]]
+- [[Drop Box Integration]]
 - [[Configuring Solr and Fedora]]
 - [Deployment Hardware](https://wiki.duraspace.org/display/hydra/Deployment+Hardware+Information)
 - [[Migration Notes]]

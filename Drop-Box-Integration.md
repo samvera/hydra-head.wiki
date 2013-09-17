@@ -1,0 +1,4 @@
+When integrating drop box into you app the easiest way to integrate the chooser app.
+There are instructions for the drop box chooser here: https://www.dropbox.com/developers/dropins/chooser/js
+Sufia has an example instantiation here: https://github.com/projecthydra/sufia/blob/master/app/views/generic_files/upload/_dropbox_chooser.html.erb
+Sufia processes the resultant urls here: https://github.com/projecthydra/sufia/blob/master/lib/sufia/files_controller_behavior.rb#L79-L90

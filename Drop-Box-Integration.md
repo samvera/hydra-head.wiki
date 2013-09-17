@@ -1,4 +1,4 @@
-When integrating drop box into you app the easiest way to integrate the chooser app.
+When integrating drop box into your app the easiest way to integrate the chooser app.
 
 There are instructions for the drop box chooser here: https://www.dropbox.com/developers/dropins/chooser/js
 

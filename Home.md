@@ -6,7 +6,7 @@ This wiki is targeted towards developers who are implementing Hydra Heads. The [
 
 ## Getting Started
 
-- **Tutorial:** [[Dive into Hydra]]
+- **Tutorial:** [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra)
 - **Tutorial:** [[Access Controls with Hydra]]
 - **Tutorial:** [Tame Your XML With OM](https://github.com/projecthydra/om/wiki/Tame-your-XML-with-OM)
 - [Technical Framework and its Parts](https://wiki.duraspace.org/display/hydra/Technical+Framework+and+its+Parts)

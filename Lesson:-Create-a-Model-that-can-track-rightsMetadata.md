@@ -22,7 +22,7 @@ class Book < ActiveFedora::Base
   # This is the include statement
   include Hydra::ModelMixins::RightsMetadata
 
-  has_metadata 'descMetadata', type: Datastream::BookMetadata
+  has_metadata 'descMetadata', type: BookMetadata
   # This defines the rightsMetadata datastream
   has_metadata "rightsMetadata", :type => Hydra::Datastream::RightsMetadata
 

@@ -26,4 +26,7 @@ This tutorial assumes that you have already gone through the lessons in the [Div
 # Next Steps
 Go back to the the [Hydra Developer Wiki](https://github.com/projecthydra/hydra/wiki) Home Page.  
 Say hello on the [hydra-tech mailing list](https://groups.google.com/forum/?fromgroups#!forum/hydra-tech) and let us know how you're using Hydra.  
+
 Check out the Hydra Project Website at [http://projecthydra.org](http://projecthydra.org)
+
+![Project Hydra Logo](https://github.com/uvalib/libra-oa/blob/a6564a9e5c13b7873dc883367f5e307bf715d6cf/public/images/powered_by_hydra.png?raw=true)

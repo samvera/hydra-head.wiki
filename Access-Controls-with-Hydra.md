@@ -4,7 +4,7 @@ _Please update this wiki to reflect any other versions that have been tested._
 # Goals
 
 # Prerequisites
-This tutorial assumes that you have already gone through the lessons in the [[Dive into Hydra]] tutorial.
+This tutorial assumes that you have already gone through the lessons in the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial.
 
 # Lessons
 

@@ -12,7 +12,7 @@ All of the methods described in this lesson are actually provided by a gem calle
 
 ### Step: Make sure you have generated the Rails Scaffolding for Books
 
-Before starting this lesson, you need to have Controller, Views and Routes set up for Books.  The easiest way to do this is by using the rails scaffold generator.  See [[Lesson: Generate Rails Scaffolding for Creating and Editing Books]] in the [[Dive into Hydra]] tutorial for step-by-step instructions.
+Before starting this lesson, you need to have Controller, Views and Routes set up for Books.  The easiest way to do this is by using the rails scaffold generator.  See [Lesson: Generate Rails Scaffolding for Creating and Editing Books](https://github.com/projecthydra/hydra/wiki/Lesson%3A-Generate-Rails-Scaffolding-for-Creating-and-Editing-Books) in the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial for step-by-step instructions.
 
 ### Step:
 

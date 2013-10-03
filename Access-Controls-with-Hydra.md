@@ -16,7 +16,7 @@ This tutorial assumes that you have already gone through the lessons in the [Div
 1. [[Lesson: Indexing Hydra Rights Metadata into Solr]]
 
 ## Enforcing Access Controls with hydra-access-controls
-1. [[Lesson: Authenticate Users with Devise]]
+<!-- 1. [[Lesson: Authenticate Users with Devise]] -->
 1. [[Lesson: Looking up which groups a user belongs to]]
 1. [[Lesson: Gated Discovery - Filter search results based on permissions]]
 1. [[Lesson: Use Hydra Access Controls to Control Access to Blacklight show Pages]]
@@ -24,6 +24,6 @@ This tutorial assumes that you have already gone through the lessons in the [Div
 1. [[Lesson: Using Hydra Access Controls and CanCan to conditionally render part of a page]]
 
 # Next Steps
-Go back to the the [[Dive into Hydra]] tutorial  
+Go back to the the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial  
 Say hello on the [hydra-tech mailing list](https://groups.google.com/forum/?fromgroups#!forum/hydra-tech) and let us know what you're using Hydra for.  
 Check out the Hydra Project Website at [http://projecthydra.org](http://projecthydra.org)

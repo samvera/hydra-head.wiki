@@ -15,13 +15,13 @@ The following steps will show you how this works.
 
 ### Step 1: Make sure you're not logged into the Hydra Tutorial application
 
-Make sure you're running a copy of the application that you built in the [[Dive into Hydra]] tutorial.  Remember that you need to have jetty running with `rake jetty:start` and the command to start the server is `rails server`.  
+Make sure you're running a copy of the application that you built in the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial.  Remember that you need to have jetty running with `rake jetty:start` and the command to start the server is `rails server`.  
 
 First we will look at how the application behaves when the user is not logged in, so if you already have the application running, make sure you've logged out.  
 
 ### Step 2: Confirm that you see Books in your search results
 
-In your browser, visit [[http://localhost:3000]] and make sure you see at least one Book in your search results.  If you don't see any Books in your search results, go back to the [[Dive into Hydra]] tutorial and follow the Lessons to create a few books and make them appear in search results.
+In your browser, visit [[http://localhost:3000]] and make sure you see at least one Book in your search results.  If you don't see any Books in your search results, go back to the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial and follow the Lessons to create a few books and make them appear in search results.
 
 ### Step 3: Look at the Solr query reported in the Rails server output
 
@@ -77,11 +77,11 @@ For this lesson, the important part of that query is the `:fq` parameter
 :fq=>["-has_model_ssim:\\"info:fedora/afmodel:FileAsset\\""]
 ```
 
-In the Dive into Hydra tutorial, we turned off access controls in [[Lesson: Turn Off Access Controls]], so the :fq simply says to filter out anything with the model FileAsset.  We'll get back to that, but for now let's see how that `:fq` parameter changes when we re-enable gated discovery in our CatalogController.
+In the Dive into Hydra tutorial, we turned off access controls in [Lesson: Turn Off Access Controls](https://github.com/projecthydra/hydra/wiki/Lesson%3A-turn-off-access-controls), so the :fq simply says to filter out anything with the model FileAsset.  We'll get back to that, but for now let's see how that `:fq` parameter changes when we re-enable gated discovery in our CatalogController.
 
 ### Step: Enable Gated Discovery in CatalogController
 
-Now we will uncomment one of the lines that we commented out in [[Lesson: Turn Off Access Controls]].
+Now we will uncomment one of the lines that we commented out in [Lesson: Turn Off Access Controls](https://github.com/projecthydra/hydra/wiki/Lesson%3A-turn-off-access-controls).
 
 Open `app/controllers/catalog_controller.rb` and find these lines
 

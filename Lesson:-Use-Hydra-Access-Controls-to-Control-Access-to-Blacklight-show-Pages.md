@@ -9,7 +9,7 @@ _Please update this wiki to reflect any other versions that have been tested._
 
 ### Step 1: Enforce Show permissions on Blacklight search results
 
-When we turned off access controls as part of the [[Dive into Hydra]] tutorial, we commented out two lines.  The first line was turning on gated discovery.  We covered that in the previous lesson.  The other line was telling Blacklight to prevent unauthorized access to `show` views for items from your searches.  Let's enable that filter and see what it does.
+When we turned off access controls as part of the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial, we commented out two lines.  The first line was turning on gated discovery.  We covered that in the previous lesson.  The other line was telling Blacklight to prevent unauthorized access to `show` views for items from your searches.  Let's enable that filter and see what it does.
 
 Open app/controllers/catalog_controller.rb and find these lines
 ```ruby

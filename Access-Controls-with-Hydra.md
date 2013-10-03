@@ -24,6 +24,6 @@ This tutorial assumes that you have already gone through the lessons in the [Div
 1. [[Lesson: Using Hydra Access Controls and CanCan to conditionally render part of a page]]
 
 # Next Steps
-Go back to the the [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) tutorial  
-Say hello on the [hydra-tech mailing list](https://groups.google.com/forum/?fromgroups#!forum/hydra-tech) and let us know what you're using Hydra for.  
+Go back to the the [Hydra Developer Wiki](https://github.com/projecthydra/hydra/wiki) Home Page.  
+Say hello on the [hydra-tech mailing list](https://groups.google.com/forum/?fromgroups#!forum/hydra-tech) and let us know how you're using Hydra.  
 Check out the Hydra Project Website at [http://projecthydra.org](http://projecthydra.org)

@@ -16,7 +16,7 @@ include Hydra::ModelMixins::RightsMetadata
 has_metadata "rightsMetadata", :type => Hydra::Datastream::RightsMetadata
 ```
 
-By convention, the include statements should be at the very beginning of your class definition, so if you're using the Book model from [[Dive into Hydra]] it might look like this with the two lines added
+By convention, the include statements should be at the very beginning of your class definition, so if you're using the Book model from [Dive into Hydra](https://github.com/projecthydra/hydra/wiki/Dive%20into%20Hydra) it might look like this with the two lines added
 ```ruby
 class Book < ActiveFedora::Base
   # This is the include statement

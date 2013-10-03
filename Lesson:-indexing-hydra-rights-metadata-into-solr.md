@@ -30,4 +30,4 @@ pp book.rightsMetadata.to_solr
 As you can see, the arrays of group ids and user ids returned by methods like `discover_access_group`, `discover_access_person`, `edit_access_person`, etc. are all being indexed into solr.  This makes it possible for us to filter search results based on a user's id and group memberships.  That filtering of search results based on user-specific access permissions is often called _gated discovery_.  
 
 # Next Step
-Go on to [[Lesson: Gated Discovery - Filter search results based on permissions]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson: Looking up which groups a user belongs to]] or return to the [[Access Controls with Hydra]] tutorial.

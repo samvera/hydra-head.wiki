@@ -17,6 +17,20 @@ RoleMapper.roles("my-email-address@gmail.com")
 ```
 The method returned an empty Array, meaning that your email address isn't associated with any roles.
 
+### Step: Sign-up the archivist
+
+From the command line in the project directory's root:
+```bash
+rails server
+```
+
+Then go to http://localhost:3000/ and:
+
+1. Click "Sign In"
+1. Click "Sign Up"
+1. Fill out the form with username "archivist1@example.com" and an 8 character password.
+1. Click "Create" 
+
 ### Step: List the roles associated with archivist1@example.com
 
 Now pass "archivist1@example.com" into `RoleMapper.roles`

@@ -38,7 +38,7 @@ If you're using Rails 3, in `app/controllers/books_controller.rb` find the lines
 
 *Note to Rails 4 Users*
 
-Rails 4 generates slightly different code for the show action:
+Rails 4 generates slightly different code for the `show` action:
 
 ```ruby
 class BooksController < ApplicationController
@@ -62,13 +62,13 @@ class BooksController < ApplicationController
   [...]
 ```
 
-You can rewrite the show action using the exact same code that is given above in the Rails 3 example, but you will need to edit the before_action to look like this:
+You can rewrite the `show` action using the exact same code that is given above in the Rails 3 example, but you will need to edit the `before_action` to look like this:
 
 ```ruby
   before_action :set_book, only: [:edit, :update, :destroy]
 ```
 
-Here we've change the before_action so that it will not fire before our show requests.
+Here we've changed the `before_action` so that it will not fire before our show requests.
 
 #### Test the Results
 

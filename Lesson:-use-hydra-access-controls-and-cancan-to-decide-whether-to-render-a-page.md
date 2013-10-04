@@ -16,7 +16,9 @@ Before starting this lesson, you need to have Controller, Views and Routes set u
 
 ### Step:
 
-In `app/controllers/books_controller.rb` find the lines that define the `show` method and add `authorize! :show, params[:id]` as the first thing the method does.
+#### Rails 3
+
+If you're using Rails 3, in `app/controllers/books_controller.rb` find the lines that define the `show` method and add `authorize! :show, params[:id]` as the first thing the method does.
 
 ```ruby
   # GET /books/1
@@ -31,6 +33,44 @@ In `app/controllers/books_controller.rb` find the lines that define the `show` m
     end
   end
 ```
+
+#### Rails 4
+
+*Note to Rails 4 Users*
+
+Rails 4 generates slightly different code for the show action:
+
+```ruby
+class BooksController < ApplicationController
+  before_action :set_book, only: [:show, :edit, :update, :destroy]
+
+  [...]
+
+  # GET /books/1
+  # GET /books/1.json
+  def show
+  end
+  
+  [...]
+
+  private
+  # Use callbacks to share common setup or constraints between actions.
+  def set_book
+    @book = Book.find(params[:id])
+  end
+
+  [...]
+```
+
+You can rewrite the show action using the exact same code that is given above in the Rails 3 example, but you will need to edit the before_action to look like this:
+
+```ruby
+  before_action :set_book, only: [:edit, :update, :destroy]
+```
+
+Here we've change the before_action so that it will not fire before our show requests.
+
+#### Test the Results
 
 Now when you try to view a Book's `show` page in the browser, you will get an error page.
 

@@ -72,7 +72,17 @@ Here we've changed the `before_action` so that it will not fire before our show 
 
 #### Test the Results
 
-Now when you try to view a Book's `show` page in the browser, you will get an error page.
+Now that we've added CanCan's abilities to `books_controller.rb`, we want to see if that controller will enforce the restrictions.  To test this, we use the `show` method on `BooksController` which has the url of:
+
+```ruby
+  http://localhost:3000/books/changeme:1
+```
+
+*The actual pid `changeme:1` may differ in your application.*
+
+You'll note that this is different than the catalog controller path of `/catalog/changeme:1` which you would get if you visited your book's show page when coming from a search result in Blacklight.  This is because we've only attached CanCan's abilities to `app/controllers/books_controller.rb` and not `app/controllers/catalog_controller.rb`.
+
+Now when you try to view a book's `show` page using the `BooksController` in the browser, you will get an error page.
 
 ```text
 CanCan::AccessDenied in BooksController#show

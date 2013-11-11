@@ -5,14 +5,13 @@ _Please update this wiki to reflect any other versions that have been tested._
 
 Given a book whose permissions look like this:
 ```text
-puts book.permissions
-{:type=>"group", :access=>"discover", :name=>"group2"}
-{:type=>"group", :access=>"read", :name=>"group3"}
-{:type=>"group", :access=>"read", :name=>"group9"}
-{:type=>"group", :access=>"read", :name=>"group8"}
-{:type=>"user", :access=>"read", :name=>"user3"}
-{:type=>"user", :access=>"edit", :name=>"bob1"}
-{:type=>"user", :access=>"edit", :name=>"sally2"}
+book.permissions_attributes = [{:type=>"group", :access=>"discover", :name=>"group2"},
+{:type=>"group", :access=>"read", :name=>"group3"},
+{:type=>"group", :access=>"read", :name=>"group9"},
+{:type=>"group", :access=>"read", :name=>"group8"},
+{:type=>"user", :access=>"read", :name=>"user3"},
+{:type=>"user", :access=>"edit", :name=>"bob1"},
+{:type=>"user", :access=>"edit", :name=>"sally2"}]
 ```
 
 The permissions will be written into the rightsMetadata datstream like so

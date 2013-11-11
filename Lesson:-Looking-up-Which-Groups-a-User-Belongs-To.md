@@ -26,7 +26,7 @@ rails server
 
 Then go to http://localhost:3000/ and:
 
-1. Click "Sign In"
+1. Click "Login"
 1. Click "Sign Up"
 1. Fill out the form with username "archivist1@example.com" and an 8 character password.
 1. Click "Create" 

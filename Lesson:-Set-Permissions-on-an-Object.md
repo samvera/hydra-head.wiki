@@ -31,7 +31,7 @@ Permissions are basically tracked as an array of Hashes that each specifies
 One way to set these is to manually modify the whole array all at once.
 
 ```text
-book.permissions = [{:name=>"bob1", :access=>"edit", :type=>'person'}, 
+book.permissions_attributes = [{:name=>"bob1", :access=>"edit", :type=>'person'}, 
   {:name=>"sally2", :access=>"edit", :type=>'person'}, {:name=>"group1", :access=>"read", :type=>'group'}, 
   {:name=>"group2", :access=>"discover", :type=>'group'}]
 ```

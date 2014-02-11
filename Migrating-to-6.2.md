@@ -3,7 +3,7 @@
   Example:
 
   ```ruby
-ActiveFedora::Base.connection_for_pid('0').next_pid
+Nokogiri::XML(ActiveFedora::Base.connection_for_pid(0).next_pid(pid_opts)).at_xpath('//xmlns:pid').text
 ```
   should be:
 

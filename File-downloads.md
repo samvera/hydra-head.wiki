@@ -6,7 +6,7 @@ end
 
   then in config/routes.rb add ```resources :downloads```
 
-  then you can do a GET /downloads/{pid}?datastream_id=thumbnail  to get the thumbnail datastream
+  then you can do a `GET /downloads/{pid}?datastream_id=thumbnail`  to get the thumbnail datastream
   
   By default this allows any user with read access to the object identified by pid to download any
   of the datastreams.  If you want to control which datastreams a user has access to:

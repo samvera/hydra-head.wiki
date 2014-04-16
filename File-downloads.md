@@ -24,6 +24,7 @@ end
   
 ```ruby
 # This example allows anyone to download a 'thumbnail' datastream
+# and requires read access to download other datastreams
 def download_permissions
   can :download, ActiveFedora::Datastream do |ds|
     ds.dsid == 'thumbnail' || can?(:read, ds.pid)

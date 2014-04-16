@@ -1,7 +1,7 @@
 ```
-  class DownloadsController < ApplicationController
-    include Hydra::Controller::DownloadBehavior
-  end
+class DownloadsController < ApplicationController
+  include Hydra::Controller::DownloadBehavior
+end
 ```
 
   then in config/routes.rb add ```resources :downloads```

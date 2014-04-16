@@ -23,9 +23,10 @@
   In hydra-head versions >= 7.0, override the `download_permissions` method of `Hydra::Ability`
   
 ```ruby
+    # This example allows anyone to download a 'thumbnail' datastream
     def download_permissions
       can :download, ActiveFedora::Datastream do |ds|
         ds.dsid == 'thumbnail' || can?(:read, ds.pid)
       end
     end
-```  
+```

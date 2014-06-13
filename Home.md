@@ -13,7 +13,6 @@ This wiki is targeted towards developers who are implementing Hydra Heads. The [
 
 Older Documentation/Tutorials:
 - [[How to Get Started]]
-- [Hydra tutorial application](https://github.com/projecthydra/hydra-tutorial)
 
 ## Documentation
 
@@ -23,7 +22,7 @@ Older Documentation/Tutorials:
 - [[Understanding Hydra Access Controls|Access Controls]]
 - [[File Uploads]]
 - [[File Downloads]]
-- [[Drop Box Integration]]
+- [[Embargos and Leases]]
 - [[Configuring Solr and Fedora]]
 - [Deployment Hardware](https://wiki.duraspace.org/display/hydra/Deployment+Hardware+Information)
 - [[Migration Notes]]

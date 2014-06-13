@@ -1,15 +1,20 @@
-## Definitions:
-Lease: Access is restricted after an expiration date.
-Embargo: Access is restricted until a release date.
-Visibility: A group of users who may view or discover an object at a particular point in time.
+### Definitions:
+<dl>
+<dt>Lease</dt>
+<dd>Access is restricted after an expiration date.</dd>
+<dt>Embargo</dt>
+<dd>Access is restricted until a release date.</dd>
+<dt>Visibility</dt>
+<dd>A group of users who may view or discover an object at a particular point in time.</dd>
+</dl>
 
-## Overview:
+### Overview:
 In Hydra leases and embargos that can go from an arbitrary visibility before the expiration/release to another visibility state.
 
-## Technical Problem:
+### Technical Problem:
 It's hard to write a Solr query for object discovery that is aware of both lease and embargo with multiple possible before and after visibility states.
 
-## Solution:
+### Solution:
 In Hydra 7.1.0+ embargoes work like this:
 
 In HydraRightsMetadata we encode only the intention of the lease or embargo. 

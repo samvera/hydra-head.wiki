@@ -1,4 +1,4 @@
-This Tutorial is known to work with hydra-head version 6.4.0.  
+This Tutorial is known to work with hydra-head versions 6.4.0 and 7.2.2.  
 _Please update this wiki to reflect any other versions that have been tested._
 
 # Goals
@@ -77,7 +77,9 @@ For this lesson, the important part of that query is the `:fq` parameter
 :fq=>["-has_model_ssim:\\"info:fedora/afmodel:FileAsset\\""]
 ```
 
-In the Dive into Hydra tutorial, we turned off access controls in [Lesson: Turn Off Access Controls](https://github.com/projecthydra/hydra/wiki/Lesson%3A-turn-off-access-controls), so the :fq simply says to filter out anything with the model FileAsset.  We'll get back to that, but for now let's see how that `:fq` parameter changes when we re-enable gated discovery in our CatalogController.
+(For hydra-head 7.2.2 the `:fq` parameter may be empty.)
+
+In the Dive into Hydra tutorial, we turned off access controls in [Lesson: make blacklight return search results](https://github.com/projecthydra/hydra/wiki/Lesson%3A-make-blacklight-return-search-results), so the :fq simply says to filter out anything with the model FileAsset.  We'll get back to that, but for now let's see how that `:fq` parameter changes when we re-enable gated discovery in our CatalogController.
 
 ### Step: Enable Gated Discovery in CatalogController
 

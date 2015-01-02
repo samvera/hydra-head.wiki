@@ -45,7 +45,9 @@ Why does RoleMapper return three roles for that email address?  Because it's lis
 
 The Hydra RoleMapper is designed to be overridden.  It provides the one spot in your code that has to be overridden in order to make your Hydra Head retrieve user role info from the source of your choice (ie. an LDAP server, Shibboleth, etc.).  For cases where you have not (yet) overridden it, the default RoleMapper simply looks in YAML files in your application's `config` directory to figure out which users belong to which groups.
 
-Open up `config/role_map_development.yml`. The contents should look like this
+The location appears to have changed between hydra-head version 6.4.0 and hydra-head version 7.2.2.
+
+For hydra-head version 6.4.0 open up `config/role_map_development.yml`. The contents should look like this
 ```text
 uva-only:
   - uva-only
@@ -64,6 +66,28 @@ admin_policy_object_editor:
 There are also role_map YAML files for each of the other Rails environments (production, test, etc.), but since the rails console runs in the development environment by default role_map_development.yml is the one we want to look at.
 
 As you can see, archivist1@example.com is listed under two different groups/roles:  "archivist" and "admin_policy_object_editor".  That's why those two roles are returned when you call `RoleMapper.roles("archivist1@example.com")`.  The third role, "registered" is automatically included because it refers to all users who are logged into the application.
+
+For hydra-head version 7.2.2 open up `config/role_map.yml`. The contents of this configuration file has separate sections for the development and test environments like this
+```development:
+  archivist:
+    - archivist1@example.com
+test:
+  archivist:
+    - archivist1@example.com
+    - archivist2@example.com
+    - leland_himself@example.com
+  admin_policy_object_editor:
+    - archivist1@example.com
+  donor:
+    - donor1@example.com
+    - leland_himself@example.com
+  researcher:
+    - archivist1@example.com
+    - researcher1@example.com
+  patron:
+    - patron1@example.com
+    - leland_himself@example.com
+```
 
 You rarely need to call `RoleMapper.roles` directly.  Instead, you will rely on methods in Hydra API that are using that method to figure out which groups a user is a member of.  In the next few lessons, you will see examples of this group-membership-aware functionality.
 

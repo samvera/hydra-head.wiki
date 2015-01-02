@@ -68,7 +68,8 @@ There are also role_map YAML files for each of the other Rails environments (pro
 As you can see, archivist1@example.com is listed under two different groups/roles:  "archivist" and "admin_policy_object_editor".  That's why those two roles are returned when you call `RoleMapper.roles("archivist1@example.com")`.  The third role, "registered" is automatically included because it refers to all users who are logged into the application.
 
 For hydra-head version 7.2.2 open up `config/role_map.yml`. The contents of this configuration file has separate sections for the development and test environments like this
-```development:
+```text
+development:
   archivist:
     - archivist1@example.com
 test:

@@ -26,21 +26,20 @@ The solr schema as found in schema.xml uses a convention with dynamic field name
 
 Examples:
 ```XML
-    <!-- text (_t...) -->
-    <dynamicField name="*_ti"    type="text" stored="false" indexed="true"  multiValued="false"/>
-    <dynamicField name="*_tim"   type="text" stored="false" indexed="true"  multiValued="true"/>
-    <dynamicField name="*_ts"    type="text" stored="true"  indexed="false" multiValued="false"/>
-    <dynamicField name="*_tsm"   type="text" stored="true"  indexed="false" multiValued="true"/>
-    <dynamicField name="*_tsi"   type="text" stored="true"  indexed="true"  multiValued="false"/>
-    <dynamicField name="*_tsim"  type="text" stored="true"  indexed="true"  multiValued="true"/>
-    <dynamicField name="*_tiv"   type="text" stored="false" indexed="true"  multiValued="false" termVectors="true" termPositions="true" termOffsets="true"/>
-    <dynamicField name="*_timv"  type="text" stored="false" indexed="true"  multiValued="true"  termVectors="true" termPositions="true" termOffsets="true"/>
-    <dynamicField name="*_tsiv"  type="text" stored="true"  indexed="true"  multiValued="false" termVectors="true" termPositions="true" termOffsets="true"/>
-    <dynamicField name="*_tsimv" type="text" stored="true"  indexed="true"  multiValued="true"  termVectors="true" termPositions="true" termOffsets="true"/>
+<!-- text (_t...) -->
+<dynamicField name="*_ti"    type="text" stored="false" indexed="true"  multiValued="false"/>
+<dynamicField name="*_tim"   type="text" stored="false" indexed="true"  multiValued="true"/>
+<dynamicField name="*_ts"    type="text" stored="true"  indexed="false" multiValued="false"/>
+<dynamicField name="*_tsm"   type="text" stored="true"  indexed="false" multiValued="true"/>
+<dynamicField name="*_tsi"   type="text" stored="true"  indexed="true"  multiValued="false"/>
+<dynamicField name="*_tsim"  type="text" stored="true"  indexed="true"  multiValued="true"/>
+<dynamicField name="*_tiv"   type="text" stored="false" indexed="true"  multiValued="false" termVectors="true" termPositions="true" termOffsets="true"/>
+<dynamicField name="*_timv"  type="text" stored="false" indexed="true"  multiValued="true"  termVectors="true" termPositions="true" termOffsets="true"/>
+<dynamicField name="*_tsiv"  type="text" stored="true"  indexed="true"  multiValued="false" termVectors="true" termPositions="true" termOffsets="true"/>
+<dynamicField name="*_tsimv" type="text" stored="true"  indexed="true"  multiValued="true"  termVectors="true" termPositions="true" termOffsets="true"/>
 
-    <!-- string (_s...) -->
-    <dynamicField name="*_si"  type="string" stored="false" indexed="true" multiValued="false"/>
-    <dynamicField name="*_sim" type="string" stored="false" indexed="true" multiValued="true"/>
-    <!-- ... -->
-
+<!-- string (_s...) -->
+<dynamicField name="*_si"  type="string" stored="false" indexed="true" multiValued="false"/>
+<dynamicField name="*_sim" type="string" stored="false" indexed="true" multiValued="true"/>
+<!-- ... -->
 ```

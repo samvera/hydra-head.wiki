@@ -1,3 +1,5 @@
+**NOTICE**: This document has not yet been updated for Hydra 9. Please help Hydra by updating this page.
+ 
 h1. Access Controls in Hydra
 
 This document is incomplete.  You will probably get more info from the Tutorial: [[Access Controls with Hydra]];

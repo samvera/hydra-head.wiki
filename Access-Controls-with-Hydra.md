@@ -1,3 +1,4 @@
+**NOTICE**: This document has not yet been updated for Hydra 9. Please help Hydra by updating this page.
 This tutorial is known to work with hydra-head _version 6.4.0_.   
 _Please update this wiki to reflect any other versions that have been tested._
 

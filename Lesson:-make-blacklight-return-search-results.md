@@ -7,7 +7,7 @@ _Please update this wiki to reflect any other versions that have been tested._
 
 # Explanation
 
-In [[Lesson - Build a Book Model]] you made a Book object, saved it, and saw that the Book's metadata was indexed in Solr.  Now we will make that Book appear in your Blacklight searches.
+In [[Lesson: Build a Book Model]] you made a Book object, saved it, and saw that the Book's metadata was indexed in Solr.  Now we will make that Book appear in your Blacklight searches.
 
 # Steps
 
@@ -35,4 +35,4 @@ Save the file, and refresh your web browser. You should now see a result for "An
 
 
 # Next Step
-Go on to [[Lesson - Define Relationships Between Objects]] or return to the [[Dive into Hydra]] page.
+Go on to [[Lesson: Define Relationships Between Objects]] or return to the [[Dive into Hydra]] page.

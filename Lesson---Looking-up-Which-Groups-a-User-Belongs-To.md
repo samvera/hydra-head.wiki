@@ -93,4 +93,4 @@ test:
 You rarely need to call `RoleMapper.roles` directly.  Instead, you will rely on methods in Hydra API that are using that method to figure out which groups a user is a member of.  In the next few lessons, you will see examples of this group-membership-aware functionality.
 
 # Next Step
-Go on to [[Lesson: Gated Discovery - Filter search results based on permissions]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Gated Discovery - Filter search results based on permissions]] or return to the [[Access Controls with Hydra]] tutorial.

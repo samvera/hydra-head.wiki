@@ -130,4 +130,4 @@ If you're using `load_and_authorize_resource`, it does that loading for you.  Th
 **Note:** A drawback of using `load_and_authorize_resource` is that it always loads a copy of the object from Fedora on every request.  By contrast, calling `authorize!` only reads the permissions metadata out of Solr, which is much faster than loading an object from Fedora.  Either method works equally well.  There is just the tradeoff: one method lets your application run faster while the other lets you have less lines of code in your Controller.
 
 # Next Step
-Go on to [[Lesson: Using Hydra Access Controls and CanCan to conditionally render part of a page]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Using Hydra Access Controls and CanCan to conditionally render part of a page]] or return to the [[Access Controls with Hydra]] tutorial.

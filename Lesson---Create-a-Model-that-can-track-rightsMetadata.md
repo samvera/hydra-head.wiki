@@ -48,4 +48,4 @@ book.permissions
 As you can see, rightsMetadata is a Hydra::Datastream::RightsMetadata Datastream and the methods provided by Hydra::AccessControls::Permissions, such as `.permissions` have been mixed into the Book model.  Now you're ready to use these things to assert permissions on objects.
 
 # Next Step
-Go on to [[Lesson: Set permissions on an object]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Set permissions on an object]] or return to the [[Access Controls with Hydra]] tutorial.

@@ -7,7 +7,7 @@ _Please update this wiki to reflect any other versions that have been tested._
 * Grant permission for users and groups to have `discover` access to an object
 
 # Explanation
-In [[Lesson: Indexing Hydra Rights Metadata into Solr]] we saw that Hydra indexes your access permissions assertions into the solr document for each object.  This allows us to filter search results based on that information.  The way Hydra does this is by injecting filter queries into the solr query specifying that it should only return documents that grant either `discover`, `read`, or `edit` permission to the currently logged in user or to any of the groups that the current user is a member of.  
+In [[Lesson - Indexing Hydra Rights Metadata into Solr]] we saw that Hydra indexes your access permissions assertions into the solr document for each object.  This allows us to filter search results based on that information.  The way Hydra does this is by injecting filter queries into the solr query specifying that it should only return documents that grant either `discover`, `read`, or `edit` permission to the currently logged in user or to any of the groups that the current user is a member of.  
 
 The following steps will show you how this works.
 
@@ -203,4 +203,4 @@ book.save
 Rerun the search in your browser.  The book should be there.
 
 # Next Step
-Go on to [[Lesson: Use Hydra Access Controls to Control Access to Blacklight Show Pages]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Use Hydra Access Controls to Control Access to Blacklight Show Pages]] or return to the [[Access Controls with Hydra]] tutorial.

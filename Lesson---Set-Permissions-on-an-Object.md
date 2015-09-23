@@ -108,4 +108,4 @@ book.save
 ```
 
 # Next Step
-Go on to [[Lesson: Reading Hydra rightsMetadata XML]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Reading Hydra rightsMetadata XML]] or return to the [[Access Controls with Hydra]] tutorial.

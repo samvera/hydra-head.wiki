@@ -34,4 +34,4 @@ You should have been redirected back to the search results page with a message r
 In the `rails console`, grant yourself 'read' or 'edit' access to the book and save the book.  Then in the browser you will be able to visit the `show` page for that book instead of being redirected like before.
 
 # Next Step
-Go on to [[Lesson: Use Hydra Access Controls and CanCan to decide whether to render a page]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Use Hydra Access Controls and CanCan to decide whether to render a page]] or return to the [[Access Controls with Hydra]] tutorial.

@@ -17,7 +17,7 @@ This tutorial assumes that you have already gone through the lessons in the [Div
 1. [[Lesson - Indexing Hydra Rights Metadata into Solr]]
 
 ## Enforcing Access Controls with hydra-access-controls
-1. [[Lesson: Authenticate Users with Devise]]
+<!-- 1. [[Lesson: Authenticate Users with Devise]] -->
 1. [[Lesson - Looking up which groups a user belongs to]]
 1. [[Lesson - Gated Discovery - Filter search results based on permissions]]
 1. [[Lesson - Use Hydra Access Controls to Control Access to Blacklight show Pages]]

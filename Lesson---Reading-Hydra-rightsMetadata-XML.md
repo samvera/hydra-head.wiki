@@ -83,4 +83,4 @@ As you can see, group ids are put into `<group>` nodes and user ids are put into
 The intermediary `<machine>` node is meant to allow you to insert human-readable information into the 'access/human' node while inserting the machine-readable assertions into 'access/machine' node.
 
 # Next Step
-Go on to [[Lesson: Indexing Hydra Rights Metadata into Solr]] or return to the [[Access Controls with Hydra]] tutorial.
+Go on to [[Lesson - Indexing Hydra Rights Metadata into Solr]] or return to the [[Access Controls with Hydra]] tutorial.

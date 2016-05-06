@@ -8,38 +8,29 @@ h3. For the Impatient
 # Switch to the hydra-head directory <pre>cd hydra-head</pre>
 # Install bundler gem <pre>gem install bundler</pre>
 # Get the project dependencies <pre>bundle install</pre>
-# Grab the jetty submodule <pre>git submodule init; git submodule update</pre>
 # Run the tests <pre>rake ci</pre> 
 This rake task:
-## creates the test apps in hydra-core/spec/internal and hydra-file-access/spec/internal
-## spins up jetty (in jettywrapper)
+## creates the test app in .internal_test_app 
+## spins up solr (in solr_wrapper)
+## spins up fedora (in fcrepo_wrapper)
 ## imports fixtures
 ## runs rspec
-## kills jetty (in jettywrapper)
+## kills solr & fedora
 
 h3. More Detailed Instructions & Notes
 
-h4. Hydra-Jetty
+h4. test wrappers
 
-In order to test the gem during development, the hydra-jetty is included as a submodule to provide both a fedora and solr instance.  Once you have cloned the github repository, run the following commands to load hydra-jetty:
+In order to test the gem during development, you need to run solr and fedora instances using solr_wrapper and fcrepo_wrapper.  The `rake ci` task automatically spins up test instances of these two services on randomly assigned test ports.
 
-<pre>
-git submodule init
-git submodule update
-</pre>
 
-To start jetty: <pre>rake jetty:start</pre>
-
-Note: the first time you start hydra-jetty, you must use the following command in order to properly configure jetty:
-
-<pre>
-rake hydra:jetty:load
-</pre>
 
 
 h4.  Testing the gem
 
-The gem must be tested within the context of a Rails 3 application.  
+**[TODO]** UPDATE THESE INSTRUCTIONS TO REFLECT THE CHANGE TO ENGINE_CART
+
+The gem must be tested within the context of a Rails ~~3~~ 4 application.  
 
 A rake task is provided for setting up a rails 3 test app in the hydra-core/spec/internal and hydra-file-access/spec/internal directories.  To generate the app, run:
 

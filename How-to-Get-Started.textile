@@ -77,7 +77,7 @@ If Rails still does not seem to be working properly, consult the output on the c
 
 h2. Tutorial: Dive Into Hydra
 
-[Dive Into Hydra](https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra) is a tutorial for an initial Hydra head setup, simple models, and solr indexing. Very helpful for beginners.
+"Dive Into Hydra":https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra is a tutorial for an initial Hydra head setup, simple models, and solr indexing. Very helpful for beginners.
 
 h2. Hydra and Rails MVC (Model, View, Controller)
 

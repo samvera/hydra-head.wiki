@@ -97,9 +97,9 @@ h3. Initial Modifications to Your Own Hydra Application
 
 "YOUR Hydra Application - Initial Modifications":https://github.com/projecthydra/hydra-head/wiki/YOUR-Hydra-Application---Initial-Modifications explains how to make two basic changes to your hydra rails application and how to write the appropriate tests for them.  You should review the Initial App Mods document before continuing this tutorial.
 
-h2. Adding a new Content Type
+h2. Adding a new Content Type, Fedora 3 and Fedora 4
 
-"Content Type Example: Journal Article":https://github.com/projecthydra/hydra-head/wiki/Content-Type-Example:-Journal-Article steps through adding the Journal Article content type to a Hydra Application, including all the parts needed in each of the MVC pieces.
+"Fedora 3 Content Type Example: Journal Article":https://github.com/projecthydra/hydra/wiki/Fedora-3-Content-Type-Example:-Journal-Article steps through adding the Journal Article content type to a Hydra Application with a Fedora 3 data store, including all the parts needed in each of the MVC pieces. "Dive Into Hydra: Build a Book Model":https://github.com/projecthydra/hydra/wiki/Lesson---Build-a-book-model-with-RDF covers adding content to a Hydra App with a Fedora 4 data store.
 
 h2. Hydra Modeling Conventions
 

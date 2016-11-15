@@ -75,7 +75,7 @@ On some systems, the http://localhost:3000 address will be broken because WEBric
 
 If Rails still does not seem to be working properly, consult the output on the command line to see if there are any errors.
 
-h2. Tutorial: Code4Lib Walkthrough
+h2. Tutorial: Dive Into Hydra
 
 [Dive Into Hydra](https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra) is a tutorial for an initial Hydra head setup, simple models, and solr indexing. Very helpful for beginners.
 

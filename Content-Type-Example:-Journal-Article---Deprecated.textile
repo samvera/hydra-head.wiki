@@ -1,4 +1,4 @@
-*This tutorial is only known to work with Hydra-Head 4. If you want to take over maintenance of this page, please do so.*
+*This tutorial is only known to work with Hydra-Head 4 and Fedora 3, however, it is a useful overview. If you want to take over maintenance of this page, please do so.*
 
 h1. Adding a Content Type to Your Hydra Application:  Journal Article Example
 

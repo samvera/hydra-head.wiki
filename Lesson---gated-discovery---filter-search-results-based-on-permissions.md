@@ -83,7 +83,7 @@ In the Dive into Hydra tutorial, we turned off access controls in [Lesson: make 
 
 ### Step: Enable Gated Discovery in CatalogController
 
-Now we will uncomment one of the lines that we commented out in [Lesson: Turn Off Access Controls](https://github.com/projecthydra/hydra/wiki/Lesson%3A-turn-off-access-controls).
+Now we will uncomment one of the lines that we commented out in [Lesson make blacklight return search results](https://github.com/samvera/hydra/wiki/Lesson---make-blacklight-return-search-results#step-1-explicitly-disable-the-code-that-enforces-access-controls-in-blacklights-catalogcontroller).
 
 Open `app/controllers/catalog_controller.rb` and find these lines
 

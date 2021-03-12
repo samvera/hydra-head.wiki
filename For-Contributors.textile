@@ -2,15 +2,15 @@ h1. For Contributors to the Hydra-Head Gem
 
 h2. Testing the Gem
 
-h3. For the Impatient 
+h3. For the Impatient
 
-# Clone the Hydra-Head code (to a fresh working copy) <pre>git clone git@github.com:projecthydra/hydra-head.git</pre>
+# Clone the Hydra-Head code (to a fresh working copy) <pre>git clone git@github.com:samvera/hydra-head.git</pre>
 # Switch to the hydra-head directory <pre>cd hydra-head</pre>
 # Install bundler gem <pre>gem install bundler</pre>
 # Get the project dependencies <pre>bundle install</pre>
-# Run the tests <pre>rake ci</pre> 
+# Run the tests <pre>bundle exec rake ci</pre>
 This rake task:
-## creates the test app in .internal_test_app 
+## creates the test app in .internal_test_app
 ## spins up solr (in solr_wrapper)
 ## spins up fedora (in fcrepo_wrapper)
 ## imports fixtures
@@ -19,29 +19,18 @@ This rake task:
 
 h3. More Detailed Instructions & Notes
 
-h4. test wrappers
-
-In order to test the gem during development, you need to run solr and fedora instances using solr_wrapper and fcrepo_wrapper.  The `rake ci` task automatically spins up test instances of these two services on randomly assigned test ports.
-
-
-
-
 h4.  Testing the gem
+Sometimes in the course of generating the internal_test_app the Gemfile.lock of the gem itself and the internal_test_app's Gemfile.lock can get out of sync. If that happens, you can run <pre>bundle update [angry_gem]</pre>. If you are testing and decide to use different versions of Ruby or particular gems, you can delete both Gemfile.lock files and re-bundle using <pre>bundle install</pre>.
 
-**[TODO]** UPDATE THESE INSTRUCTIONS TO REFLECT THE CHANGE TO ENGINE_CART
-
-The gem must be tested within the context of a Rails ~~3~~ 4 application.  
-
-A rake task is provided for setting up a rails 3 test app in the hydra-core/spec/internal and hydra-file-access/spec/internal directories.  To generate the app, run:
-
+In order to run a single spec, in one terminal window start the test server using
 <pre>
-rake generate
+bundle exec rake test_server
 </pre>
 
-The specs fixtures for testing the Hydra-Head gem are all contained within the spec/support directories of the gems.  Once you have installed the test app and have Hydra-Jetty running, you will be able to run the specs for each gem via the provided rake tasks.
-
-In order to run a single spec use the following from the command line:
+then in another window use the following from the command line:
 
 <pre>
-rake spec SPEC=spec/controllers/catalog_controller_spec.rb  # path to the spec file you wish to run
+bundle exec rake spec SPEC=spec/controllers/catalog_controller_spec.rb  # path to the spec file you wish to run
 </pre>
+
+When running individual tests, you may get success on one gem and failure on the other gem - this is expected, since some tests exist only in a single gem. 

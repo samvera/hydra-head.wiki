@@ -19,7 +19,8 @@ This rake task:
 
 h3. More Detailed Instructions & Notes
 
-h4.  Testing the gem
+h4. Testing the gem
+
 Sometimes in the course of generating the internal_test_app the Gemfile.lock of the gem itself and the internal_test_app's Gemfile.lock can get out of sync. If that happens, you can run <pre>bundle update [angry_gem]</pre>. If you are testing and decide to use different versions of Ruby or particular gems, you can delete both Gemfile.lock files and re-bundle using <pre>bundle install</pre>.
 
 In order to run a single spec, in one terminal window start the test server using
@@ -33,4 +34,4 @@ then in another window use the following from the command line:
 bundle exec rake spec SPEC=spec/controllers/catalog_controller_spec.rb  # path to the spec file you wish to run
 </pre>
 
-When running individual tests, you may get success on one gem and failure on the other gem - this is expected, since some tests exist only in a single gem. 
+When running individual tests, you may get success on one gem and failure on the other gem - this is expected, since some tests exist only in a single gem.

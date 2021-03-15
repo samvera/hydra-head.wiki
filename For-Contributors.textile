@@ -17,14 +17,19 @@ This rake task:
 ## runs rspec
 ## kills solr & fedora
 
-h3. More Detailed Instructions & Notes
+h3. More Detailed Testing Instructions & Notes
 
-h4. Testing the gem
+h4. Development gem dependencies
+
+Sometimes the versions of gems needed for development outpace the gems needed for the gemspec itself. It is valuable to keep the requirements for the gem itself as broad as possible, to allow for broad adoption, but gems we use exclusively for development and testing may require a higher version of a gem, particularly rails. To test the gem using a higher version of rails you can set the environment variable @RAILS_VERSION@ and then @bundle install@. E.g. @RAILS_ENV=">= 5.2.4" bundle install@
 
 Sometimes in the course of generating the internal_test_app the Gemfile.lock of the gem itself and the internal_test_app's Gemfile.lock can get out of sync. If that happens, you can run
 <pre>bundle update [angry_gem]</pre>
 If you are testing and decide to use different versions of Ruby or particular gems, you can delete both Gemfile.lock files and re-bundle using
 <pre>bundle install</pre>
+
+h4. Running single tests
+
 In order to run a single spec, in one terminal window start the test server using
 <pre>bundle exec rake test_server</pre>
 

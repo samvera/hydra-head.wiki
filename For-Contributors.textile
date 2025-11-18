@@ -38,3 +38,13 @@ then in another window use the following from the command line:
 <pre>bundle exec rake spec SPEC=spec/controllers/catalog_controller_spec.rb  # path to the spec file you wish to run</pre>
 
 When running individual tests, you may get success on one gem and failure on the other gem - this is expected, since some tests exist only in a single gem.
+
+h3. Testing with docker-compose
+
+Hydra-head has a docker-compose.yml if solr_wrapper or fcrepo_wrapper cause problems or if you'd rather run solr and fedora inside docker.
+
+<pre>docker-compose up</pre>
+
+then in another window run the rspec tests directly:
+
+<pre>bundle exec rspec spec</pre>
